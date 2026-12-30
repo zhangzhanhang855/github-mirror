@@ -7,7 +7,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 // 目标 GitHub 站点配置（自动拆分为域名和默认路径，避免拼接成 /用户名/用户名/repo）
-const TARGET_URL = process.env.TARGET_URL || 'https://github.com/zhangzhanhang855';
+const TARGET_URL = process.env.TARGET_URL || 'https://github.com';
 const parsedTarget = new URL(TARGET_URL);
 const TARGET_ORIGIN = parsedTarget.origin;
 const TARGET_HOST = parsedTarget.host;
