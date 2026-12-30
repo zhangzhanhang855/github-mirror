@@ -6,7 +6,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 // 设置要代理的目标服务器地址（请替换为目标地址）
-const TARGET_URL = 'https://github.com';
+const TARGET_URL = 'https://github.com/proxy';
 
 // 托管静态前端网页
 app.use(express.static(path.join(__dirname, 'public')));
